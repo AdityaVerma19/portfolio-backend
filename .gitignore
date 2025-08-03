@@ -1,0 +1,3 @@
+# Ignore the node_modules directory, which can be reinstalled node_modules
+
+# Ignore the .env file, which contains your secret API key .env
